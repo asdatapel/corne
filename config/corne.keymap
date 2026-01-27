@@ -20,6 +20,17 @@
             tapping-term-ms = <400>;
             quick-tap-ms = <200>;
         };
+
+        rpht: rpht {
+            compatible = "zmk,behavior-hold-tap";
+            label = "RPHT";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <400>;
+            quick-tap-ms = <200>;
+            hold-trigger-key-positions = <1 2 3 4 5 13 14 15 16 17 25 26 27 28 29>;
+        };
     };
 
     keymap {
@@ -34,10 +45,10 @@
 
             display-name = "Base";
             bindings = <
-&kp TAB    &kp Q  &kp W               &kp F     &kp P  &kp B        &kp J    &kp L  &kp U      &kp Y    &kp CARET  &kp BSPC
-&trans     &kp A  &lpht LEFT_SHIFT R  &kp S     &kp T  &kp G        &kp M    &kp N  &kp E      &kp I    &kp O      &trans
-&kp LSHFT  &kp Z  &kp X               &kp C     &kp D  &kp V        &kp K    &kp H  &kp COMMA  &kp DOT  &kp FSLH   &kp ESC
-                                      &kp LGUI  &sl 1  &kp SPACE    &kp RET  &sl 2  &kp RALT
+&kp TAB    &kp Q         &kp W         &kp F          &kp P               &kp B        &kp J                &kp L          &kp U         &kp Y              &kp CARET  &kp BSPC
+&trans     &lpht LGUI A  &lpht LALT R  &lpht LCTRL S  &lpht LEFT_SHIFT T  &kp G        &rpht RIGHT_SHIFT M  &rpht RCTRL N  &rpht RALT E  &rpht RIGHT_GUI I  &kp O      &trans
+&kp LSHFT  &kp Z         &kp X         &kp C          &kp D               &kp V        &kp K                &kp H          &kp COMMA     &kp DOT            &kp FSLH   &kp ESC
+                                       &kp LGUI       &sl 1               &kp SPACE    &kp RET              &sl 2          &kp RALT
             >;
         };
 
