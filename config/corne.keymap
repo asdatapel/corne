@@ -45,10 +45,10 @@
 
             display-name = "Base";
             bindings = <
-&kp TAB    &kp Q         &kp W         &kp F          &kp P               &kp B        &kp J    &kp L           &kp U          &kp Y         &kp CARET     &kp BSPC
-&trans     &lpht LGUI A  &lpht LALT R  &lpht LCTRL S  &lpht LEFT_SHIFT T  &kp G        &kp M    &rpht RSHIFT N  &rpht RCTRL E  &rpht RALT I  &rpht RGUI O  &kp DEL
-&kp LSHFT  &kp Z         &kp X         &kp C          &kp D               &kp V        &kp K    &kp H           &kp COMMA      &kp DOT       &kp FSLH      &kp ESC
-                                       &kp LGUI       &sl 2               &kp SPACE    &kp RET  &sl 1           &kp RALT
+&kp TAB       &kp Q         &kp W         &kp F          &kp P               &kp B        &kp J    &kp L           &kp U          &kp Y         &kp CARET     &kp BSPC
+&kp CAPSLOCK  &lpht LGUI A  &lpht LALT R  &lpht LCTRL S  &lpht LEFT_SHIFT T  &kp G        &kp M    &rpht RSHIFT N  &rpht RCTRL E  &rpht RALT I  &rpht RGUI O  &kp DEL
+&kp LSHFT     &kp Z         &kp X         &kp C          &kp D               &kp V        &kp K    &kp H           &kp COMMA      &kp DOT       &kp FSLH      &kp ESC
+                                          &kp LGUI       &sl 2               &kp SPACE    &kp RET  &sl 1           &kp RALT
             >;
         };
 
