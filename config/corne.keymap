@@ -62,7 +62,7 @@
             display-name = "Lower";
             bindings = <
 &kp TAB     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5    &kp N6        &kp N7         &kp N8         &kp N9        &kp N0        &kp BSPC
-&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &trans        &kp LEFT       &kp DOWN       &kp UP_ARROW  &kp RIGHT     &trans
+&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &kp LEFT      &kp DOWN       &kp UP_ARROW   &kp RIGHT     &trans        &trans
 &kp LSHFT   &trans        &trans        &trans        &trans        &trans          &kp LA(LEFT)  &kp LA(RIGHT)  &kp LA(RIGHT)  &kp LG(LEFT)  &kp LC(LEFT)  &kp LC(RIGHT)
                                         &kp LGUI      &trans        &kp SPACE       &kp RET       &trans         &kp RALT
             >;
