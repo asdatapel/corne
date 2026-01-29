@@ -45,10 +45,10 @@
 
             display-name = "Base";
             bindings = <
-&kp TAB       &kp Q         &kp W         &kp F          &kp P               &kp B        &kp J    &kp L           &kp U          &kp Y         &kp CARET     &kp BSPC
-&kp CAPSLOCK  &lpht LGUI A  &lpht LALT R  &lpht LCTRL S  &lpht LEFT_SHIFT T  &kp G        &kp M    &rpht RSHIFT N  &rpht RCTRL E  &rpht RALT I  &rpht RGUI O  &kp DEL
-&kp LSHFT     &kp Z         &kp X         &kp C          &kp D               &kp V        &kp K    &kp H           &kp COMMA      &kp DOT       &kp FSLH      &kp ESC
-                                          &kp LGUI       &sl 2               &kp SPACE    &kp RET  &sl 1           &kp RALT
+&kp TAB    &kp Q         &kp W         &kp F          &kp P               &kp B        &kp J    &kp L           &kp U          &kp Y         &kp CARET     &kp BSPC
+&kp LCTRL  &lpht LGUI A  &lpht LALT R  &lpht LCTRL S  &lpht LEFT_SHIFT T  &kp G        &kp M    &rpht RSHIFT N  &rpht RCTRL E  &rpht RALT I  &rpht RGUI O  &kp DEL
+&kp LSHFT  &kp Z         &kp X         &kp C          &kp D               &kp V        &kp K    &kp H           &kp COMMA      &kp DOT       &kp FSLH      &kp ESC
+                                       &kp LGUI       &sl 2               &kp SPACE    &kp RET  &sl 1           &kp RALT
             >;
         };
 
@@ -61,10 +61,10 @@
 
             display-name = "Lower";
             bindings = <
-&kp TAB     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5    &kp N6   &kp N7              &kp N8         &kp N9        &kp N0         &kp BSPC
-&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &trans   &kp LEFT            &kp DOWN       &kp UP_ARROW  &kp RIGHT      &trans
-&kp LSHFT   &trans        &trans        &trans        &trans        &trans          &trans   &kp LA(LEFT_ARROW)  &kp LA(RIGHT)  &kp LG(LEFT)  &kp LG(RIGHT)  &trans
-                                        &kp LGUI      &trans        &kp SPACE       &kp RET  &trans              &kp RALT
+&kp TAB     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5    &kp N6        &kp N7         &kp N8         &kp N9        &kp N0        &kp BSPC
+&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &trans        &kp LEFT       &kp DOWN       &kp UP_ARROW  &kp RIGHT     &trans
+&kp LSHFT   &trans        &trans        &trans        &trans        &trans          &kp LA(LEFT)  &kp LA(RIGHT)  &kp LA(RIGHT)  &kp LG(LEFT)  &kp LC(LEFT)  &kp LC(RIGHT)
+                                        &kp LGUI      &trans        &kp SPACE       &kp RET       &trans         &kp RALT
             >;
         };
 
